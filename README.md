@@ -16,24 +16,30 @@ The **Closed Defense** is a chess opening and defensive setup conceived for Whit
 
 All strategic principles described in this repository represent the **intended design philosophy** of the system and are not presented as experimentally proven results prior to formal testing.
 
-## Original Main Line (v1.0)
+## Original Main Line (White Only — v1.0)
 
-```pgn
-1. e4 e5
-2. d3 f6
-3. Be3 g6
-4. c3 d6
-5. Qd2 h6
-6. f3 Ne7
-7. g4 c6
-8. Bg2 g5
-9. b4 Bd7
-10. h3 Bg7
-11. Ne2 b6
-12. Rg1 c5
+```text
+1. e4
+2. d3
+3. Be3
+4. c3
+5. Qd2
+6. f3
+7. g4
+8. Bg2
+9. b4
+10. h3
+11. Ne2
+12. Rg1
 ```
 
-See [`MAIN-LINE.pgn`](MAIN-LINE.pgn) for the preserved PGN file and [`VARIATIONS.pgn`](VARIATIONS.pgn) for the recorded variations.
+## Recorded Variations (White Only — v1.0)
+
+- **Variation 1:** `13. Na3`
+- **Variation 2:** `13. a3 → 14. c4`
+- **Variation 3:** `13. c4 → 14. a3 → 15. Kd1 → 16. Nbc3 → 17. Ra2`
+
+Full PGN reference files (with illustrative opponent replies for chess viewer/engine compatibility) are stored in [`MAIN-LINE.pgn`](MAIN-LINE.pgn) and [`VARIATIONS.pgn`](VARIATIONS.pgn).
 
 ## Repository Structure
 
@@ -53,6 +59,6 @@ Closed-Defense/
 
 ## Status
 
-- **Current Version:** `v1.0` (Original Documented Version)
+- **Current Version:** `v1.0` (Original Documented Version — preserved as written)
+- **Perspective:** White only (core system sequence)
 - **Testing Status:** Pending — no engine evaluations, match results, or statistical findings have been recorded yet. See [`TESTING.md`](TESTING.md).
-- **Legality Check Note:** White's move sequences and the main line are legal as written. In Variation 3, Black's move `14... Nd7` requires the `d7` square to be vacated first (for example, via `12... Be6`); the original sequence is preserved verbatim and documented in [`VARIATIONS.pgn`](VARIATIONS.pgn).
