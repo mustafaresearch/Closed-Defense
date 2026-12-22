@@ -41,6 +41,12 @@ All strategic principles described in this repository represent the **intended d
 
 Full PGN reference files (with illustrative opponent replies for chess viewer/engine compatibility) are stored in [`MAIN-LINE.pgn`](MAIN-LINE.pgn) and [`VARIATIONS.pgn`](VARIATIONS.pgn).
 
+## Board Diagrams (White Only)
+
+![Main Line after 12. Rg1](diagrams/main-line-move-12.svg)
+
+See [`diagrams/`](diagrams/README.md) for all four diagrams (Main Line + Variations 1–3).
+
 ## Repository Structure
 
 ```text
