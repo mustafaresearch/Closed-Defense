@@ -1,0 +1,39 @@
+[Event "Closed Defense — Variation 1 (v1.0)"]
+[Site "GitHub: mustafaresearch/Closed-Defense"]
+[Date "2026.12.19"]
+[Round "1"]
+[White "Mustafa Hussein (Closed Defense)"]
+[Black "Illustrative Opponent"]
+[Result "*"]
+[Annotator "Mustafa Hussein"]
+[Note "Original recorded variation branching after 12. Rg1"]
+
+1. e4 e5 2. d3 f6 3. Be3 g6 4. c3 d6 5. Qd2 h6 6. f3 Ne7 7. g4 c6 8. Bg2 g5
+9. b4 Bd7 10. h3 Bg7 11. Ne2 b6 12. Rg1 Be6 13. Na3 d5 *
+
+[Event "Closed Defense — Variation 2 (v1.0)"]
+[Site "GitHub: mustafaresearch/Closed-Defense"]
+[Date "2026.12.19"]
+[Round "2"]
+[White "Mustafa Hussein (Closed Defense)"]
+[Black "Illustrative Opponent"]
+[Result "*"]
+[Annotator "Mustafa Hussein"]
+[Note "Original recorded variation after 12. Rg1 c5"]
+
+1. e4 e5 2. d3 f6 3. Be3 g6 4. c3 d6 5. Qd2 h6 6. f3 Ne7 7. g4 c6 8. Bg2 g5
+9. b4 Bd7 10. h3 Bg7 11. Ne2 b6 12. Rg1 c5 13. a3 Kf7 14. c4 d5 *
+
+[Event "Closed Defense — Variation 3 (v1.0 - Original Preserved)"]
+[Site "GitHub: mustafaresearch/Closed-Defense"]
+[Date "2026.12.19"]
+[Round "3"]
+[White "Mustafa Hussein (Closed Defense)"]
+[Black "Illustrative Opponent"]
+[Result "*"]
+[Annotator "Mustafa Hussein"]
+[Note "Preserved verbatim as provided. System focus is on White. Note for strict PGN legality: if branching after 12... c5 instead of 12... Be6, Black's bishop remains on d7, so 14... Nd7 requires d7 to be vacated first."]
+
+1. e4 e5 2. d3 f6 3. Be3 g6 4. c3 d6 5. Qd2 h6 6. f3 Ne7 7. g4 c6 8. Bg2 g5
+9. b4 Bd7 10. h3 Bg7 11. Ne2 b6 12. Rg1 c5 13. c4 Kf7 14. a3 Nd7 15. Kd1 Rb8
+16. Nbc3 Kg6 17. Ra2 *
